@@ -122,6 +122,10 @@ export default function LandingPage() {
       ]}
       title="Signature Menu"
       description="Flavorful plates, wraps, and sides cooked to perfection."
+      buttons={[
+        {
+          text: "Start Order",          href: "#contact"}
+      ]}
     />
   </div>
 
